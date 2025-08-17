@@ -1,0 +1,92 @@
+*{
+    margin:0; 
+    font-family: 'Times New Roman', Times, serif;
+    padding: 0;
+}
+
+h1{
+    font-size:40px;
+}
+
+body{
+    background-color: rgb(228, 228, 228);
+    text-align: center;
+    margin-top: 80px;
+}
+
+.calculadora{
+    background-color: #292828;
+    color: #e7e7e7;
+    padding: 3rem;
+    max-height: 50%;
+    width: 20%;
+    margin: 0 auto;
+    margin-top: 100px;
+    border-radius: 10px;
+}
+
+.display{
+    background-color: rgb(228, 228, 228);
+    width: 40%;
+    margin: 0 auto;
+    border-radius: 7px;
+    color: #292828;
+    padding: 0.3rem;
+}
+
+.botoes{
+    padding:20px;
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+    justify-content: center;
+}
+
+.operador{
+    padding: 0.4rem;
+    border-radius: 12px;
+    width: 60%;
+
+}
+
+.numero{
+    padding: 0.4rem;
+    border-radius: 12px;
+    width: 60%;
+}
+
+.numero:hover{
+    width: 65%;
+    cursor: pointer;
+}
+
+.operador:hover{
+    width: 65%;
+    cursor: pointer;
+}
+
+#clear{
+    padding: 0.4rem;
+    border-radius: 12px;
+    width: 60%;
+}
+
+#igual{
+    padding: 0.4rem;
+    border-radius: 12px;
+    width: 60%;
+}
+
+#clear:hover{
+    width: 65%;
+    cursor: pointer;
+    background-color: rgb(241, 40, 40);
+    color: #e7e7e7;
+}
+
+#igual:hover{
+    width: 65%;
+    cursor: pointer;
+    background-color: rgb(89, 184, 0);
+    color: #e7e7e7;
+}
